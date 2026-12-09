@@ -75,12 +75,9 @@ See [`fidelity-eval/`](./fidelity-eval/):
 - **Work link 1:** https://mainlylogin-cloud.github.io/every-life-is-a-museum/
 - **Work link 2:** https://github.com/mainlylogin-cloud/every-life-is-a-museum
 - **Work link 3:** Notion public brief above
-- **X handle:** `@minshine26` (account exists; no posts yet — product work is on GitHub/Notion)
+- **X handle:** `@minshine26` (account exists; no posts yet — product proof is on GitHub/Notion)
 - **Public channels / Threads:** none on this application pack (autobiography-only links)
 
 ## Privacy
 
 This repository contains **no** client names, recordings, phone numbers, addresses, or pricing tied to real families.
-
-
-
