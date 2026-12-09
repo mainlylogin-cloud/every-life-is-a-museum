@@ -1,9 +1,21 @@
 # Every Life Is a Museum
 
 **Public portfolio artifact for [Grok for Builders](https://grok.com/builders)**  
-Builder: **Minhee Lee** (Melbourne, Australia · Seoul launch path)
+Builder: **Minhee Lee** · Melbourne, Australia · Seoul launch path  
+GitHub: [@mainlylogin-cloud](https://github.com/mainlylogin-cloud)
 
 > Fictional sample life only. No real family, client, or pilot-participant data.
+
+## Open these three links (reviewer path)
+
+1. **Live demo (GitHub Pages)**  
+   https://mainlylogin-cloud.github.io/every-life-is-a-museum/
+2. **This repo**  
+   https://github.com/mainlylogin-cloud/every-life-is-a-museum
+3. **Public project brief (Notion)**  
+   https://burnt-fuchsia-6d8.notion.site/Every-Life-Is-a-Museum-AI-Senior-Autobiography-43184bd9719a8146a859ccc59bb6391f
+
+Also: Threads [@minshineclub](https://www.threads.com/@minshineclub)
 
 ## One sentence
 
@@ -19,26 +31,33 @@ An AI-assisted senior autobiography product that turns **spoken** life stories i
 | Differentiator | Native-language record + side-by-side English edition for immigrant families (AU ↔ KR path) |
 | Guardrail | No invented memories — every generated line must trace to transcript |
 
-## Live demo (this repo)
+## Live demo
 
-Open [`index.html`](./index.html) — a public museum-page prototype:
+Open the Pages URL above — museum-page prototype with:
 
 - five life chapters
 - KO / EN side-by-side sample
 - voice-note slot (browser speech demo)
-- explicit “not live yet” status for production app / automated calls
+- explicit "not live yet" status for production app / automated calls
+
+## Public fidelity sample (shipped)
+
+See [`fidelity-eval/`](./fidelity-eval/):
+
+- 5 PASS/FAIL cases for quote-preserving edit and bilingual drift
+- Scoring rule: invent a fact not in the transcript → FAIL
+
+This is the kind of feedback loop I will run on Grok models if accepted.
 
 ## What is real today (Dec 2026)
 
 - Market research across memoir / life-story products (Storyworth-class, LifeLoom-class, Korean premium peers)
 - Five-chapter interview SOP + family intake design
 - Notion ops / content stack
-- This HTML museum prototype
+- This HTML museum prototype + public fidelity sample
 - Pilot #1 scheduled (private; not shown here)
 
 ## What Grok is for (concrete build plan)
-
-Not “AI vibes.” Concrete layers:
 
 1. **Grok API — interview engine**  
    Adaptive next question + thin-answer re-ask from prior transcript + life stage tags.
@@ -51,21 +70,21 @@ Not “AI vibes.” Concrete layers:
 
 ### 30-day shipping target if accepted
 
-- Week 1: transcript → chapter timeline JSON schema + fidelity eval set  
-- Week 2: follow-up question agent with “no invention” tests  
+- Week 1: expand fidelity eval + transcript → chapter timeline schema  
+- Week 2: follow-up question agent with failing tests when the model invents detail  
 - Week 3: museum page generator from structured chapters (replace this static HTML)  
 - Week 4: Bot checklist for pilot session ops + bilingual draft pass  
 
 Feedback I can return to the Grok team: long-form KO fidelity, quote-preservation failures, bilingual drift, tool-use reliability on multi-step editorial pipelines.
 
-## Apply links (fill on the form)
+## Form values (Grok for Builders)
 
 - **Role:** Builder or Creator (solo)
-- **GitHub:** `https://github.com/<your-username>/every-life-is-a-museum` (this repo)
-- **Work link 1:** GitHub Pages demo `https://<your-username>.github.io/every-life-is-a-museum/`
-- **Work link 2:** Public Notion brief (Share to web enabled)
-- **Work link 3:** https://www.threads.com/@minshineclub
-- **X handle:** your personal X (the form asks for X, not Threads)
+- **GitHub profile:** https://github.com/mainlylogin-cloud
+- **Work link 1:** https://mainlylogin-cloud.github.io/every-life-is-a-museum/
+- **Work link 2:** https://github.com/mainlylogin-cloud/every-life-is-a-museum
+- **Work link 3:** https://burnt-fuchsia-6d8.notion.site/Every-Life-Is-a-Museum-AI-Senior-Autobiography-43184bd9719a8146a859ccc59bb6391f
+- **X handle:** @minshine26 (confirm on form)
 
 ## Honest status
 
