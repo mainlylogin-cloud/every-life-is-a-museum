@@ -33,7 +33,7 @@ An AI-assisted senior autobiography product that turns **spoken** life stories i
 | --- | --- |
 | Real problem | Email/homework memoir products often drop off; some peers already use AI phone — our bet is human Session 1 + KO oral history + bilingual edition + no-invention rule |
 | Design bet | Interview architecture first (session map + follow-ups), software second |
-| Product shape | 5 short conversations (20–25 min). Session 1 human. Later sessions + editorial pipeline designed for Grok |
+| Product shape | 5 short conversations (20–25 min): childhood–teens / 20s / 30s–40s work / midlife hard years / present. Session 1 human. Later sessions + editorial pipeline designed for Grok |
 | Differentiator | Native-language record + side-by-side English edition for immigrant families (AU ↔ KR) |
 | Guardrail | No invented memories — every generated line must trace to transcript |
 
@@ -75,11 +75,12 @@ See [`fidelity-eval/`](./fidelity-eval/):
 - **Work link 1:** https://mainlylogin-cloud.github.io/every-life-is-a-museum/
 - **Work link 2:** https://github.com/mainlylogin-cloud/every-life-is-a-museum
 - **Work link 3:** Notion public brief above
-- **X handle:** confirm with Minhee before submit
+- **X handle:** `@minshine26` (account exists; no posts yet — product work is on GitHub/Notion)
 - **Public channels / Threads:** none on this application pack (autobiography-only links)
 
 ## Privacy
 
 This repository contains **no** client names, recordings, phone numbers, addresses, or pricing tied to real families.
+
 
 
