@@ -15,7 +15,6 @@ GitHub: [@mainlylogin-cloud](https://github.com/mainlylogin-cloud)
 3. **Public project brief (Notion)**  
    https://burnt-fuchsia-6d8.notion.site/Every-Life-Is-a-Museum-AI-Senior-Autobiography-43184bd9719a8146a859ccc59bb6391f
 
-Also: Threads [@minshineclub](https://www.threads.com/@minshineclub)
 
 ## One sentence
 
@@ -53,7 +52,7 @@ See [`fidelity-eval/`](./fidelity-eval/):
 
 - Labeled PASS/FAIL sample cases for quote-preserving edit and bilingual drift
 - Scoring rule: invent a fact not in the transcript → FAIL
-- After real Grok runs: see `fidelity-eval/results.md` (when present)
+- Live Grok web-chat runs (2026-12-09): see [`fidelity-eval/results.md`](./fidelity-eval/results.md) (prompts + raw outputs + PASS/FAIL; chat link inside). **No live Grok API product integration yet.**
 
 ## What Grok is for (concrete build plan)
 
@@ -76,8 +75,10 @@ See [`fidelity-eval/`](./fidelity-eval/):
 - **Work link 1:** https://mainlylogin-cloud.github.io/every-life-is-a-museum/
 - **Work link 2:** https://github.com/mainlylogin-cloud/every-life-is-a-museum
 - **Work link 3:** Notion public brief above
-- **X handle:** confirm before submit
+- **X handle:** confirm with Minhee before submit (no Threads @minshineclub on work links)
+- **Public channels:** do not list @minshineclub on this application pack
 
 ## Privacy
 
 This repository contains **no** client names, recordings, phone numbers, addresses, or pricing tied to real families.
+
