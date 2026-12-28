@@ -1,6 +1,6 @@
 # Grok feedback log (Builders-facing)
 
-Builder: Minhee Lee · product: Every Life Is a Museum  
+Builder: Minhee Lee · product: Lifemoir (working title: Every Life Is a Museum)  
 Last update: 2026-12-11 · fictional samples only
 
 This is the feedback surface I want to keep sending if accepted: **where Grok helps oral-history products, and where long-form KO speech still breaks.**
