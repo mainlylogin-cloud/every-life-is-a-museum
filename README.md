@@ -1,88 +1,36 @@
-# Every Life Is a Museum
+# Lifemoir
 
-**Public portfolio artifact for [Grok for Builders](https://grok.com/builders)**  
-Builder: **Minhee Lee** · Melbourne, Australia · Korean-speaking families (AU ↔ KR)  
-GitHub: [@mainlylogin-cloud](https://github.com/mainlylogin-cloud)
+Lifemoir helps immigrant families record a parent's life story in the language the parent speaks. The adult child phones and asks the questions. The parent only has to pick up the phone. AI turns the conversation into a book that keeps the parent's own words.
 
-> Fictional sample life only. No real family, client, or pilot-participant data.
+Built by **Minhee Lee**, a solo builder in Melbourne, Australia, who directs and tests AI tools. "Every Life Is a Museum" was the working title, so some links still use it.
 
-## Open these three links (reviewer path)
+> Everything in this repository uses a fictional speaker. It holds no family recordings, transcripts, names or contact details.
 
-1. **Live demo (GitHub Pages)**  
-   https://mainlylogin-cloud.github.io/every-life-is-a-museum/
-2. **This repo**  
-   https://github.com/mainlylogin-cloud/every-life-is-a-museum
-3. **Public project brief (Notion)**  
-   https://burnt-fuchsia-6d8.notion.site/Every-Life-Is-a-Museum-AI-Senior-Autobiography-43184bd9719a8146a859ccc59bb6391f
+## Start here
 
-## One sentence
+1. [fidelity-check](./fidelity-check/): a small Grok-powered tool that finds sentences the speaker never said
+2. [Voice to chapter with grok-4.7](./fidelity-eval/results-api-osunrye.md): two API runs on a fictional Korean speaker, with the failures and the rules that fixed them
+3. [Demo page](https://mainlylogin-cloud.github.io/every-life-is-a-museum/): what a finished story could look like
+4. [Project brief (Notion)](https://burnt-fuchsia-6d8.notion.site/Every-Life-Is-a-Museum-AI-Senior-Autobiography-43184bd9719a8146a859ccc59bb6391f)
 
-An AI-assisted senior autobiography product that turns **spoken** life stories into a **curated digital museum** + **print-ready bilingual book**, without making elders fill weekly questionnaires.
+## Where it stands (28 December 2026)
 
-## Honest status (read first)
+| | |
+|---|---|
+| First real conversation | Recorded on 27 December 2026, about 14 minutes, with the storyteller's consent. It is private and was **not** processed with Grok. |
+| What it taught us | The first draft was accurate but too polished. A family member said it did not sound like the storyteller. Keeping the voice is now a rule, next to "never invent". |
+| Grok so far | [Web chat tests](./fidelity-eval/results.md) (9 December) and [two API runs](./fidelity-eval/results-api-osunrye.md) (11 December), all on fictional samples |
+| fidelity-check | Written, offline tests pass, live scored run still to come |
+| Not built yet | Automated calls, the customer web app, any language other than Korean |
 
-- **Pilot #1** is **planned for mid-December 2026**. **The first real-family interview has not happened yet.**
-- **Grok usage today (two layers, honest):**
-  - Web chat Auto fidelity runs (2026-12-09) — [fidelity-eval/results.md](./fidelity-eval/results.md)
-  - Grok API grok-4.7 voice→chapter experiment on a **fictional** elder sample (2026-12-11) — [fidelity-eval/results-api-osunrye.md](./fidelity-eval/results-api-osunrye.md)
-  - Builders feedback surface — [fidelity-eval/grok-feedback-log.md](./fidelity-eval/grok-feedback-log.md)
-- **No shipped production API product pipeline yet.** Automated AI interview calls and production web app are **not live**.
-- Phone note: Grok Voice Korean quality still to validate; a real phone line needs separate telephony integration.
+## What Grok does here
 
-## Why reviewers should care
+- **Now:** checks drafts against transcripts and shows its evidence, which the script verifies.
+- **Next:** suggests a follow-up question from what the parent just said.
+- **Next:** edits a chapter while keeping the speaker's dialect and phrasing, measured by the same checker.
 
-| Signal | Detail |
-| --- | --- |
-| Real problem | Email/homework memoir products often drop off; some peers already use AI phone — our bet is human Session 1 + KO oral history + bilingual edition + no-invention rule |
-| Design bet | Interview architecture first (session map + follow-ups), software second |
-| Product shape | 5 short conversations (20–25 min): childhood–teens / 20s / 30s–40s work / midlife hard years / present. Session 1 human. Later sessions + editorial pipeline designed for Grok |
-| Differentiator | Native-language record + side-by-side English edition for immigrant families (AU ↔ KR) |
-| Guardrail | No invented memories — every generated line must trace to transcript |
-| Feedback value | API voice run logged real failure modes (dropped uncertain line, dialect smoothing, unmarked ASR gaps) and fix rules R1/R2 — not only PASS screenshots |
+Memoir services with AI interviews already exist. The part we want to solve in the open is trust: showing a family, line by line, that the book says what their parent said.
 
-## Live demo
+## Feedback for the Grok team
 
-Open the Pages URL above — museum-page prototype with:
-
-- five life chapters
-- KO / EN side-by-side sample
-- voice-note slot (browser speech demo)
-- explicit not-live status for production app / automated calls
-
-## Public fidelity sample
-
-See [fidelity-eval/](./fidelity-eval/):
-
-- Labeled PASS/FAIL sample cases for quote-preserving edit and bilingual drift
-- Scoring rule: invent a fact not in the transcript → FAIL
-- Live Grok web-chat runs (2026-12-09): [results.md](./fidelity-eval/results.md)
-- Live Grok API voice→chapter experiment (2026-12-11, fictional sample): [results-api-osunrye.md](./fidelity-eval/results-api-osunrye.md)
-- Feedback log for xAI reviewers: [grok-feedback-log.md](./fidelity-eval/grok-feedback-log.md)
-
-## What Grok is for (concrete build plan)
-
-1. **Grok API — interview engine** — adaptive next question + thin-answer re-ask; quote-preserving compression (already exercised on spoken KO fictional sample)
-2. **Grok API / Voice — capture** — transcription / chapter alignment (Voice KO still to validate)
-3. **Grok Build — product surface** — museum viewer, family access, bilingual export
-4. **Grok Bot — ops** — scheduling, reminders, delivery checklist
-
-### 30-day shipping target if accepted
-
-- Week 1: freeze transcript→chapter schema from the API voice run; expand R1/R2 eval cases
-- Week 2: follow-up question agent with failing tests when the model invents detail or drops uncertain lines
-- Week 3: museum page generator from structured chapters
-- Week 4: Bot checklist for pilot session ops + bilingual draft pass
-
-## Form values (Grok for Builders)
-
-- **Role:** Builder or Creator (solo)
-- **GitHub profile:** https://github.com/mainlylogin-cloud
-- **Work link 1:** https://mainlylogin-cloud.github.io/every-life-is-a-museum/
-- **Work link 2:** https://github.com/mainlylogin-cloud/every-life-is-a-museum
-- **Work link 3:** Notion public brief above
-- **X handle:** @minshine26 (account exists; no posts yet — product proof is on GitHub/Notion)
-- **Public channels / Threads:** none on this application pack (autobiography-only links)
-
-## Privacy
-
-This repository contains **no** client names, recordings, phone numbers, addresses, or pricing tied to real families.
+[grok-feedback-log.md](./fidelity-eval/grok-feedback-log.md) lists where Grok dropped, smoothed or over-marked Korean speech, and what changed after we added rules.

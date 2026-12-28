@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Every Life Is a Museum — public prototype (sample life)</title>
+  <title>Lifemoir: public prototype (fictional sample life)</title>
   <meta name="description" content="Public prototype for Grok for Builders. Fictional sample only — no real family data." />
   <style>
     :root {
@@ -46,7 +46,7 @@
     .card h2 { margin: 0 0 10px; font-size: 1.05rem; color: var(--gold); font-weight: 600; }
     .meta { font-family: ui-sans-serif, system-ui, sans-serif; font-size: 13px; color: var(--muted); }
     .chapters { display: grid; gap: 10px; margin-top: 8px; }
-    .ch {
+    .ch { color: var(--ink);
       border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px;
       background: rgba(0,0,0,.18); cursor: pointer; transition: border-color .15s, transform .15s;
     }
@@ -83,11 +83,11 @@
 <body>
   <div class="wrap">
     <div class="badge">Public prototype · fictional sample life · no real client data</div>
-    <h1>Every Life Is a Museum</h1>
+    <h1>Lifemoir</h1>
     <p class="sub">
-      Spoken life stories become a curated digital museum and a print-ready book.
-      The senior never fills a questionnaire — they talk. Session 1 is human.
-      Later sessions and the editorial pipeline are designed to run on <strong>Grok Build + Grok API + Grok Bot</strong>.
+      A parent's life story, told in the language they speak. The adult child phones and asks;
+      the parent only has to pick up. AI turns the conversation into a book that keeps the parent's own words.
+      This page is a prototype with a made-up life. "Every Life Is a Museum" was the working title.
     </p>
 
     <div class="grid">
@@ -113,15 +113,15 @@
     <div class="why">
       <div class="card">
         <h2>Why this shape</h2>
-        <p>Some memoir tools (Storyworth-class) ask elders to type weekly email answers — completion often dies. Others (LifeLoom-class) already run AI phone interviews, so a phone call alone is not the differentiator. This prototype bets on Korean oral history, a human Session 1, and a side-by-side KO↔EN museum page with a no-invention rule.</p>
+        <p>Memoir services with AI interviews already exist. Lifemoir is for families split across languages and countries: a familiar voice asks the questions, the story stays in the parent's language, and nothing is added that they did not say.</p>
       </div>
       <div class="card">
         <h2>Why Grok</h2>
-        <p>Pipeline work: adaptive follow-ups, quote-preserving edit, KO↔EN edition, museum page generation, Bot scheduling. One model family, one usage pool.</p>
+        <p>Grok checks each draft line against the transcript and must show its evidence. The code is in the repo under fidelity-check. Follow-up questions and voice-keeping edits come next.</p>
       </div>
       <div class="card">
         <h2>Builder status (Dec 2026)</h2>
-        <p>Research + interview SOP + intake design + this public prototype. Pilot #1 planned for mid-December; first interview not held yet. No live Grok product API integration yet. Production app and automated calls not live — that is the Grok Build gap.</p>
+        <p>The first real conversation was recorded on 27 December 2026 with consent. It is private and was not processed with Grok. Grok tests so far use a fictional speaker. Automated calls and the customer app are not built yet.</p>
       </div>
     </div>
 
@@ -129,7 +129,7 @@
       Built by <strong>Minhee Lee</strong> · Melbourne, Australia · Korean-speaking families (AU ↔ KR)<br />
       Live demo: <a href="https://mainlylogin-cloud.github.io/every-life-is-a-museum/" target="_blank" rel="noopener">mainlylogin-cloud.github.io/every-life-is-a-museum</a><br />
       Repo: <a href="https://github.com/mainlylogin-cloud/every-life-is-a-museum" target="_blank" rel="noopener">github.com/mainlylogin-cloud/every-life-is-a-museum</a><br />
-      Fidelity sample: <a href="https://github.com/mainlylogin-cloud/every-life-is-a-museum/tree/main/fidelity-eval" target="_blank" rel="noopener">fidelity-eval/</a><br />
+      Grok API tests: <a href="https://github.com/mainlylogin-cloud/every-life-is-a-museum/tree/main/fidelity-eval" target="_blank" rel="noopener">fidelity-eval/</a><br />
       Brief: <a href="https://burnt-fuchsia-6d8.notion.site/Every-Life-Is-a-Museum-AI-Senior-Autobiography-43184bd9719a8146a859ccc59bb6391f" target="_blank" rel="noopener">Notion public page</a><br />
       Grok for Builders portfolio artifact · no brand social listed on this page.
       <p style="margin:.8rem 0 0">Voice button uses the Web Speech API if available; no audio file is uploaded. Sample life is fictional.</p>
