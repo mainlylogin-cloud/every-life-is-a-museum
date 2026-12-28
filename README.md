@@ -2,7 +2,7 @@
 
 Lifemoir helps immigrant families record a parent's life story in the language the parent speaks. The adult child phones and asks the questions. The parent only has to pick up the phone. AI turns the conversation into a book that keeps the parent's own words.
 
-Built by **Minhee Lee**, a solo builder in Melbourne, Australia, who directs and tests AI tools. "Every Life Is a Museum" was the working title, so some links still use it.
+Built by **Minhee Lee**, a solo builder in Melbourne, Australia, who directs and tests AI tools. X: [@lifemoir](https://x.com/lifemoir). "Every Life Is a Museum" was the working title, so some links still use it.
 
 > Everything in this repository uses a fictional speaker. It holds no family recordings, transcripts, names or contact details.
 
